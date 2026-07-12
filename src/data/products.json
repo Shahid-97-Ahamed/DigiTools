@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "PixelCraft Design Suite",
+    "description": "A full vector and UI design toolkit for creating interfaces, logos and marketing graphics without leaving your browser.",
+    "price": 24.99,
+    "period": "monthly",
+    "tag": "Popular",
+    "tagType": "popular",
+    "features": [
+      "3000+ ready templates",
+      "Real-time team editing",
+      "Export to SVG, PNG & PDF"
+    ],
+    "icon": "design-tool"
+  },
+  {
+    "id": 2,
+    "name": "WordWizard AI Writer",
+    "description": "Draft blog posts, ad copy and product descriptions in seconds with a writing assistant tuned for marketers.",
+    "price": 18.0,
+    "period": "monthly",
+    "tag": "New",
+    "tagType": "new",
+    "features": [
+      "50+ writing templates",
+      "Grammar & tone checker",
+      "Plagiarism detection"
+    ],
+    "icon": "writing"
+  },
+  {
+    "id": 3,
+    "name": "FolioBuilder Portfolio",
+    "description": "Launch a stunning personal portfolio site in minutes with drag-and-drop blocks and a custom domain.",
+    "price": 49.0,
+    "period": "yearly",
+    "tag": "Best Seller",
+    "tagType": "best-seller",
+    "features": [
+      "20 designer layouts",
+      "Free custom domain",
+      "Built-in SEO tools"
+    ],
+    "icon": "portfolio"
+  },
+  {
+    "id": 4,
+    "name": "SocialPulse Manager",
+    "description": "Schedule, publish and analyse posts across every major social network from one clean dashboard.",
+    "price": 29.99,
+    "period": "monthly",
+    "tag": "Popular",
+    "tagType": "popular",
+    "features": [
+      "Multi-account scheduling",
+      "Engagement analytics",
+      "Best-time-to-post AI"
+    ],
+    "icon": "social-media"
+  },
+  {
+    "id": 5,
+    "name": "OpsFlow Automation",
+    "description": "Connect your favourite apps and automate repetitive workflows without writing a single line of code.",
+    "price": 39.0,
+    "period": "monthly",
+    "tag": "Best Seller",
+    "tagType": "best-seller",
+    "features": [
+      "500+ app integrations",
+      "Visual workflow builder",
+      "Unlimited automations"
+    ],
+    "icon": "operation"
+  },
+  {
+    "id": 6,
+    "name": "PackTrack Logistics",
+    "description": "Track shipments, manage inventory and keep customers updated with automated delivery notifications.",
+    "price": 59.0,
+    "period": "monthly",
+    "tag": "New",
+    "tagType": "new",
+    "features": [
+      "Live shipment tracking",
+      "Inventory alerts",
+      "Automated customer emails"
+    ],
+    "icon": "package"
+  },
+  {
+    "id": 7,
+    "name": "PeopleHub CRM",
+    "description": "Keep every customer conversation, deal and follow-up organised in a CRM your whole team will enjoy using.",
+    "price": 129.0,
+    "period": "yearly",
+    "tag": "Popular",
+    "tagType": "popular",
+    "features": [
+      "Contact & deal pipelines",
+      "Email & call logging",
+      "Sales forecasting"
+    ],
+    "icon": "user"
+  },
+  {
+    "id": 8,
+    "name": "LaunchPad Startup Kit",
+    "description": "Everything a founder needs to go from idea to launch: landing pages, waitlists and analytics in one bundle.",
+    "price": 199.0,
+    "period": "one-time",
+    "tag": "Best Seller",
+    "tagType": "best-seller",
+    "features": [
+      "Landing page builder",
+      "Waitlist & email capture",
+      "Lifetime updates"
+    ],
+    "icon": "rocket"
+  }
+]
