@@ -48,7 +48,7 @@ function Banner() {
           </div>
         </div>
 
-        {/* Image */}
+        {/* Image section start */}
         <div className="relative">
           <div className="absolute inset-0 -z-10 rounded-3xl bg-gradient-to-br from-brand/20 to-transparent blur-2xl" />
           <img
