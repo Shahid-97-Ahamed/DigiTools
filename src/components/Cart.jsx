@@ -36,7 +36,7 @@ function Cart({ cart, onRemove, onCheckout }) {
 
   return (
     <div className="mx-auto max-w-2xl">
-      {/* 1-column list of cart items */}
+      {/* 1-column list of cart items  dkdjkwjd*/}
       <ul className="space-y-4">
         {cart.map((item) => (
           <li
