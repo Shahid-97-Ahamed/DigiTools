@@ -20,7 +20,7 @@ const icons = {
   user: user,
 };
 
-// Fallback to the rocket icon if a key is missing.
+
 export const getIcon = (key) => icons[key] || rocket;
 
 export default icons;
