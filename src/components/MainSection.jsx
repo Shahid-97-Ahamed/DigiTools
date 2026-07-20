@@ -15,7 +15,7 @@ function MainSection({
   return (
     <section id="products" className="bg-base-200 py-16 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        {/* heading */}
+        {/* heading  start here*/}
         <div className="text-center">
           <span className="text-sm font-semibold uppercase tracking-widest text-brand">
             Marketplace
