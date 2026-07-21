@@ -36,7 +36,7 @@ function Footer() {
             </p>
           </div>
 
-          {/* link columns */}
+          {/* link columns hjhsah */}
           {columns.map((col) => (
             <div key={col.title}>
               <h4 className="font-display text-sm font-bold uppercase tracking-wide text-white/80">
